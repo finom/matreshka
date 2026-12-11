@@ -56,7 +56,7 @@ Let’s declare "isValid" property which depends on "userName" and "password" pr
 })
 ```
 
-"isValid" will equal ``true``, if the length of a user’s name is not less than four characters and the length of a password — five. [calc](https://matreshka.js.org/#Matreshka-calc) method is another cool feature of the framework. Some properties can depend on other ones which depend on the third ones and the third ones can totally depend on the properties of some other object. Meanwhile, you are protected from the iterative references. The method stops a cycle if there are dangerous dependencies.
+"isValid" will equal ``true``, if the length of a user’s name is not less than four characters and the length of a password is not less than five. [calc](https://matreshka.js.org/#Matreshka-calc) method is another cool feature of the framework. Some properties can depend on other ones which depend on the third ones and the third ones can totally depend on the properties of some other object. Meanwhile, you are protected from the iterative references. The method stops a cycle if there are dangerous dependencies.
 
 Now let’s bind the object properties to the elements on the page. First, declare a ``"sandbox"``. The “sandbox” is necessary for restricting the instance influence by one element on the page and avoiding collisions with other objects (for example, if there are two elements with the same class on the page). Next bind the other elements.
 
@@ -77,7 +77,7 @@ Now let’s bind the object properties to the elements on the page. First, decla
 
 As you see, for the other elements a nonstandard ``:sandbox`` selector is used, which refers to the sandbox (to the element with ``login-form`` class name). In this case it isn’t obligatory as the page contains only our form. Otherwise, if there are a few forms or other widgets on the page, it is strongly recommended to restrict chosen elements such way.
 
-Then bind the button which is responsible for the form submission to ``"isValid"`` property. When ``"isValid"`` equals ``true``, add ``"disabled"`` class name to the element, when it equals ``false`` — remove it. This is an example of the one-way binder, i. e. the object property value influences the state of HTML element, but not vice versa.
+Then bind the button which is responsible for the form submission to ``"isValid"`` property. When ``"isValid"`` equals ``true``, add ``"disabled"`` class name to the element, when it equals ``false``, remove it. This is an example of the one-way binder, i. e. the object property value influences the state of HTML element, but not vice versa.
 
 ```js
 .bindNode("isValid", ":sandbox .submit", {
