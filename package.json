@@ -99,17 +99,17 @@
     "prepublishOnly": "node scripts/ci-only.mjs"
   },
   "devDependencies": {
-    "@babel/core": "^8.0.7",
-    "@babel/preset-env": "^8.0.7",
-    "@biomejs/biome": "^2.5.15",
-    "@rollup/plugin-terser": "^1.0.0",
-    "@vitest/coverage-v8": "^5.0.4",
+    "@babel/core": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
+    "@biomejs/biome": "^2.6.10",
+    "@rollup/plugin-terser": "^1.1.0",
+    "@vitest/coverage-v8": "^5.1.2",
     "acorn": "^8.19.0",
     "acorn-walk": "^8.3.5",
-    "fast-check": "^4.10.2",
-    "jsdom": "^30.1.2",
-    "rollup": "^4.64.6",
+    "fast-check": "^4.11.0",
+    "jsdom": "^31.0.1",
+    "rollup": "^4.70.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   }
 }
