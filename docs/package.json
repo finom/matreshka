@@ -16,7 +16,7 @@
     "@tailwindcss/oxide": "^4.3.5",
     "markdown-it": "^15.0.3",
     "sharp": "^0.35.6",
-    "shiki": "^4.6.0",
+    "shiki": "^4.6.1",
     "tailwindcss": "^4.3.5"
   }
 }
