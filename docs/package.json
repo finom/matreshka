@@ -14,9 +14,9 @@
   "devDependencies": {
     "@tailwindcss/node": "^4.3.5",
     "@tailwindcss/oxide": "^4.3.5",
-    "markdown-it": "^15.0.3",
+    "markdown-it": "^15.2.0",
     "sharp": "^0.35.6",
-    "shiki": "^4.6.0",
+    "shiki": "^4.7.0",
     "tailwindcss": "^4.3.5"
   }
 }
